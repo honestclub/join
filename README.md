@@ -47,3 +47,15 @@ button goes to the cal.com discovery call, carrying any `utm_*` / `fbclid`
 tags from the ad link (or `utm_source=instagram` if the ad has none), plus
 `utm_content` naming which button was tapped. The "Stay in touch" email
 form is Kit form `10191454`; its stock styles live in `start/kit-form.css`.
+
+## Homepage chat
+
+The pop up on the homepage slides in at the "My people" cards and hides at
+the closing "Come say hey" card. It is scripted, not AI.
+
+- The questions and answer buttons are in `index.html` (`data-chat-pop`).
+- The reply to each answer is in the `REPLIES` list at the top of `chat.js`.
+- Tapping "Pick a time with me" opens the cal.com discovery call with the
+  visitor's answer filled in as the booking note. Nothing is stored before that.
+- Tapping the X on the first message hides it for good in that browser
+  (`honest-club-chat-hidden` in local storage). Clear that to see it again.
