@@ -254,6 +254,8 @@
             </div>
 
             <div class="container hero">
+                <div class="hero-split">
+                <div>
                 <h1>
                     Honest coaching for
                     <span class="highlight">designers</span>,
@@ -300,6 +302,26 @@
                     </video>
                     <figcaption>A minute with me: who I coach, and what it feels like to work together.</figcaption>
                 </figure>
+                </div>
+
+                <!-- The conversation starts here and finishes in the closing card -->
+                <ul class="chat chat-hero">
+                    <li class="me">
+                        <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                        <div class="chat-bubble"><span class="chat-sr">Andrew: </span>how's work?</div>
+                    </li>
+                    <li class="you">
+                        <div class="chat-bubble"><span class="chat-sr">You: </span>good! busy!</div>
+                    </li>
+                    <li class="me">
+                        <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                        <div class="chat-bubble"><span class="chat-sr">Andrew: </span>no, honestly</div>
+                    </li>
+                    <li class="you">
+                        <div class="chat-bubble chat-typing"><span class="chat-sr">You are typing</span><i></i><i></i><i></i></div>
+                    </li>
+                </ul>
+                </div>
             </div>
         </section>
 
@@ -312,11 +334,10 @@
                 </h2>
 
                 <p class="page-intro reveal">
-                    I work best with people who feel things deeply. Big
-                    emotion is not a problem to be managed here, it is the
-                    material we work with. It is what lets us get past the
-                    tidy version of the story and into the kind of change
-                    that actually holds.
+                    You got the job. You're good at it. And something still
+                    feels off. I work best with people who feel things
+                    deeply. Big emotion is not a problem to be managed here,
+                    it is the material we work with.
                 </p>
 
                 <!-- Each image is a photo slot: the landscape shows until the
@@ -539,6 +560,12 @@
                     How I show up <span class="highlight">for you</span>
                 </h2>
 
+                <p class="page-intro reveal">
+                    Everyone has advice for you. If advice was going to fix
+                    it, it would have by now. I'd rather ask what you want,
+                    then help you go after it.
+                </p>
+
                 <div class="values-grid reveal-stagger">
                     <div class="value-row">
                         <img
@@ -657,12 +684,40 @@
                         <p>Roles and titles shift when something inside shifts first. In my experience, that shift shows up around the eighth session, so we stay with it until you can hear yourself clearly without me.</p>
                     </li>
                 </ul>
-                <div class="section-cta reveal">
-                    <p>Twenty-five minutes, no cost, and you get a real session out of it. We will talk through packages and pricing there too.</p>
-                    <a href="https://cal.com/honest-club/discovery-call" class="btn-primary">
-                        Book a free discovery call
-                        <span class="arrow">&rarr;</span>
-                    </a>
+                <div class="chat-call-row reveal">
+                    <div class="chat-call-text">
+                        <h2 class="section-title">
+                            How the call <span class="highlight">really goes</span>
+                        </h2>
+                        <p>The things people wonder about before they book, answered honestly.</p>
+                        <a href="https://cal.com/honest-club/discovery-call" class="btn-primary">
+                            Book a free discovery call
+                            <span class="arrow">&rarr;</span>
+                        </a>
+                    </div>
+                    <ul class="chat chat-call">
+                        <li class="you">
+                            <div class="chat-bubble"><span class="chat-sr">You: </span>is it actually free?</div>
+                        </li>
+                        <li class="me">
+                            <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                            <div class="chat-bubble"><span class="chat-sr">Andrew: </span>yep. 25 minutes, no cost, and it's a real session.</div>
+                        </li>
+                        <li class="you">
+                            <div class="chat-bubble"><span class="chat-sr">You: </span>do I need to prep anything?</div>
+                        </li>
+                        <li class="me">
+                            <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                            <div class="chat-bubble"><span class="chat-sr">Andrew: </span>nope. just bring whatever's been on your mind.</div>
+                        </li>
+                        <li class="you">
+                            <div class="chat-bubble"><span class="chat-sr">You: </span>and then you sell me something?</div>
+                        </li>
+                        <li class="me">
+                            <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                            <div class="chat-bubble"><span class="chat-sr">Andrew: </span>at the end I'll share how coaching works, packages and pricing included. you decide if it lands.</div>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
@@ -754,6 +809,15 @@
             <div class="container">
                 <div class="final-cta reveal">
                     <span class="sticker pop" aria-hidden="true"><b>Free</b>25 min<br />session</span>
+                    <ul class="chat chat-end">
+                        <li class="you">
+                            <div class="chat-bubble"><span class="chat-sr">You: </span>ok, honestly? I don't know if I want this anymore.</div>
+                        </li>
+                        <li class="me">
+                            <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                            <div class="chat-bubble"><span class="chat-sr">Andrew: </span>I'm really glad you said that. let's start there.</div>
+                        </li>
+                    </ul>
                     <h2>Come say <span class="highlight">hey</span>!</h2>
                     <p>
                         Free 25-minute call. It doubles as a sample coaching
@@ -824,7 +888,74 @@
             </div>
         </footer>
 
+        <!-- CHAT POP UP. Stays hidden until chat.js shows it at "My people".
+             The replies to each answer are in chat.js. -->
+        <div class="chat-pop" data-chat-pop hidden>
+            <div class="chat-nudge" data-chat-nudge hidden>
+                <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                <button type="button" class="chat-nudge-say" data-chat-open>looking to get coached in something?</button>
+                <button type="button" class="chat-x" data-chat-dismiss aria-label="No thanks, hide this"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+            </div>
+            <button type="button" class="chat-face-btn" data-chat-face aria-label="Open the chat with Andrew" hidden>
+                <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+            </button>
+            <div class="chat-panel" data-chat-panel data-theme="dark" role="dialog" aria-label="Chat with Andrew" tabindex="-1" hidden>
+                <div class="chat-panel-top">
+                    <span class="chat-panel-name">Andrew</span>
+                    <button type="button" class="chat-x" data-chat-close aria-label="Close the chat"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+                </div>
+                <ul class="chat chat-log" data-chat-log role="log" aria-live="polite">
+                    <li class="me">
+                        <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                        <div class="chat-bubble"><span class="chat-sr">Andrew: </span>looking to get coached in something?</div>
+                    </li>
+                    <li class="me" data-chat-question hidden>
+                        <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                        <div class="chat-bubble"><span class="chat-sr">Andrew: </span>what's on your mind right now?</div>
+                    </li>
+                    <li class="you" data-chat-answered hidden>
+                        <div class="chat-bubble"><span class="chat-sr">You: </span><span data-chat-text></span></div>
+                    </li>
+                    <li class="me" data-chat-reply hidden>
+                        <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                        <div class="chat-bubble"><span class="chat-sr">Andrew: </span><span data-chat-text></span></div>
+                    </li>
+                    <li class="me" data-chat-invite hidden>
+                        <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                        <div class="chat-bubble"><span class="chat-sr">Andrew: </span>let's talk about it. your first call with me is free.</div>
+                    </li>
+                    <li class="me" data-chat-typing hidden>
+                        <img class="chat-face" src="/images/web/avatar-andrew-smiling.webp" width="40" height="40" alt="" />
+                        <div class="chat-bubble chat-typing"><span class="chat-sr">Andrew is typing</span><i></i><i></i><i></i></div>
+                    </li>
+                </ul>
+                <div data-chat-ask hidden>
+                    <div class="chat-answers">
+                        <button type="button" data-answer="stuck">I'm stuck at work</button>
+                        <button type="button" data-answer="changing">something's changing</button>
+                        <button type="button" data-answer="unsure">I don't know what I want</button>
+                        <button type="button" data-answer="everything">honestly? everything</button>
+                    </div>
+                    <form class="chat-say" data-chat-form>
+                        <label class="chat-sr" for="chat-words">Tell me in your own words</label>
+                        <input id="chat-words" name="words" type="text" maxlength="280" autocomplete="off" placeholder="or say it your way" />
+                        <button type="submit" aria-label="Send"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7" /></svg></button>
+                    </form>
+                    <p class="chat-fine">This part replies automatically. The call is with the real me. In crisis? Call or text <a href="tel:988">988</a>.</p>
+                </div>
+                <div class="chat-book" data-chat-book hidden>
+                    <a href="https://cal.com/honest-club/discovery-call" class="btn-primary" data-chat-link>
+                        Pick a time with me
+                        <span class="arrow">&rarr;</span>
+                    </a>
+                    <p>25 minutes on Zoom. Your answer goes in the booking notes, so I can read it before we meet. You can edit it first.</p>
+                    <button type="button" class="chat-again" data-chat-restart>Start over</button>
+                </div>
+            </div>
+        </div>
+
         <script src="/site.js" defer></script>
+        <script src="/chat.js" defer></script>
         <script>
             // Easter egg: the profile photo flips over like a card,
             // alternating between laughing and serious over time
